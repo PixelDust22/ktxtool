@@ -1,0 +1,9 @@
+[package]
+name = "testaa"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+image = "0.25.9"
+clap = { version = "4.5.18", features = ["derive"] }
+ash = { version = "0.38", default-features = false }
